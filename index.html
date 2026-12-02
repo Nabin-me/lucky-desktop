@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#245dd9"><meta name="description" content="Open an orange game CD on a working, nostalgic Windows XP-style desktop.">
+<title>Lucky's Desktop · Top Flash Games</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='a' x2='1' y2='1'%3E%3Cstop stop-color='%23fff4ac'/%3E%3Cstop offset='.35' stop-color='%23ffb71b'/%3E%3Cstop offset='1' stop-color='%23cf4802'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='29' fill='url(%23a)' stroke='%23a04010' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%233d3142' stroke='%23ffe391' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="shell.css">
+<script src="sounds.js" defer></script><script src="shell.js" defer></script>
+</head>
+<body>
+<svg id="icon-sheet" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false"><defs id="icon-defs"></defs></svg>
+<main id="desktop" aria-label="Windows XP-style desktop" tabindex="-1">
+  <div id="shortcuts" aria-label="Desktop shortcuts"></div>
+  <div id="windows" aria-label="Open windows"></div>
+</main>
+<footer id="taskbar" aria-label="Taskbar">
+  <button id="start" aria-label="Start" aria-expanded="false" aria-controls="startmenu"><span id="startmark"></span><i>start</i></button>
+  <div id="quicklaunch" aria-label="Quick launch"><i class="ql-grip"></i><button id="showdesktop" title="Show Desktop" aria-label="Show Desktop"></button><i class="ql-grip"></i></div>
+  <div id="tasks" aria-label="Running applications"></div>
+  <div id="tray" aria-label="Notification area">
+    <button id="speaker" title="Volume" aria-label="Volume"></button><button id="network" title="Connection status" aria-label="Connection status"></button><button id="clock" title="Date and Time" aria-label="Date and Time"></button>
+  </div>
+</footer>
+<nav id="startmenu" aria-label="Start menu" hidden>
+  <header id="userpane"><span id="avatar" aria-hidden="true"></span><strong>Player</strong></header>
+  <div id="startcontent"><div id="startleft"><div id="pinned"></div><hr><div id="frequent"></div><div class="start-spacer"></div><hr><button id="allprograms" aria-expanded="false">All Programs <span class="green-arr"></span></button></div><div id="startright"></div></div>
+  <footer id="startfoot"><button id="logoff">Log Off</button><button id="power">Turn Off Computer</button></footer>
+</nav>
+<div id="flyout" class="classic-menu" hidden></div>
+<div id="subflyout" class="classic-menu" hidden></div>
+<div id="context" class="classic-menu" hidden></div>
+<aside id="traypopup" hidden></aside>
+<aside id="autoplay" hidden aria-label="Game disc notification"><button class="balloon-close" aria-label="Dismiss notification" title="Close">×</button><button class="balloon-open"><span class="balloon-title"><b>i</b> New disc in drive D:</span><span>Top Flash Games 2007<br>Click here to browse the game disc.</span></button></aside>
+<section id="session" hidden></section>
+<div id="live-status" class="sr" aria-live="polite"></div>
+<noscript>This desktop needs JavaScript for the window manager and games.</noscript>
+</body></html>

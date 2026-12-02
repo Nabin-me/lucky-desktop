@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Display and Sounds</title><link rel="stylesheet" href="settings.css"><script defer src="sounds.js"></script><script defer src="settings.js"></script></head>
+<body><main><div class="tabs" role="tablist" aria-label="Properties"><button type="button" role="tab" id="tab-display" aria-selected="true" aria-controls="display">Desktop</button><button type="button" role="tab" id="tab-audio" aria-selected="false" aria-controls="audio">Sounds</button><button type="button" role="tab" id="tab-about" aria-selected="false" aria-controls="about">About</button></div>
+<div class="panels">
+<section id="display" role="tabpanel" aria-labelledby="tab-display">
+  <div class="monitor"><div id="screen"></div><i></i></div>
+  <fieldset><legend>Background</legend><div class="row"><span id="wallpaper-name">Green Hills (included)</span><label class="browse">Browse…<input type="file" data-key="wallpaper" accept="image/png,image/jpeg,image/bmp,image/webp,image/gif,.bmp" aria-label="Choose desktop wallpaper"></label></div><p>The included wallpaper is a re-creation. Use Browse to load your own copy of Bliss or another picture.</p></fieldset>
+  <div class="actions"><button type="button" data-reset="wallpaper">Restore default</button></div>
+</section>
+<section id="audio" role="tabpanel" aria-labelledby="tab-audio" hidden>
+  <fieldset><legend>Sound scheme</legend><label class="mute"><input type="checkbox" id="mute"> Mute desktop sounds</label><p>The built-in sounds are original XP-style cues. To use your own files, choose one for each event.</p></fieldset>
+  <div id="sound-rows"></div>
+</section>
+<section id="about" role="tabpanel" aria-labelledby="tab-about" hidden>
+  <h1>Lucky Desktop</h1><p>A fan-made browser desktop inspired by Windows XP and the orange-CD collection <strong>Top Flash Games 2007</strong>, credited to Lucky.</p>
+  <p>The built-in games and the pinball table are new recreations. This is not a copy of the original CD or Windows XP, and does not run Windows executables.</p>
+  <p>Imported wallpaper and sounds stay on this browser. Nothing is uploaded.</p>
+  <fieldset class="archive"><legend>From the Flash era</legend>
+    <p><a href="https://www.youtube.com/watch?v=c-bC2U24ZYM" target="_blank" rel="noopener noreferrer">Lucky collection gameplay footage ↗</a></p>
+    <p>Original Flash-era games on their creators’ Newgrounds pages. These open separately and are not a verified part of Lucky’s disc.</p>
+    <p><a href="https://www.newgrounds.com/portal/view/301341" target="_blank" rel="noopener noreferrer">Fancy Pants Adventures ↗</a> · <a href="https://www.newgrounds.com/portal/view/59593" target="_blank" rel="noopener noreferrer">Alien Hominid ↗</a> · <a href="https://www.newgrounds.com/portal/view/183575" target="_blank" rel="noopener noreferrer">UFA ↗</a></p>
+  </fieldset>
+  <p class="small">Windows XP and Space Cadet are referenced for identification. This project is not affiliated with Microsoft, Maxis, or Lucky.</p>
+</section>
+<p id="notice" role="status" aria-live="polite"></p>
+</div></main></body></html>
